@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soundarya GT — The Music Museum | Software & AI Portfolio</title>
+<meta name="description" content="Walk through Soundarya GT’s music museum portfolio of full-stack development, AI automation and machine learning projects in Bengaluru.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="museum.css">
+<header>
+<button id="home" aria-label="Soundarya GT, entrance"><svg width="43" height="48" viewBox="0 0 46 48" aria-hidden="true"><path d="M7 30V11Q23-3 39 11v19M12 28V13Q23 3 34 13v11M27 34V13l7 4" fill="none" stroke="currentColor" stroke-width="1.6"/><ellipse fill="currentColor" cx="22" cy="35" rx="6.5" ry="4" transform="rotate(-25 22 35)"/><text x="14" y="30" font-family="Georgia" fill="currentColor" font-size="19">S</text></svg>Music Museum</button>
+<button id="audio" aria-pressed="false"><svg width="26" height="24" viewBox="0 0 26 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-8v6"/></svg><span>Play music</span></button>
+<button id="menu" aria-haspopup="dialog">Rooms <b></b></button>
+</header>
+<main>
+<div id="scene">
+<img id="hall" src="west.webp" fetchpriority="low" alt="">
+<canvas aria-hidden="true"></canvas>
+</div>
+<section id="cover">
+<img src="entry.webp" id="art" alt="A gallery of Indian instruments mounted on illuminated crimson velvet." fetchpriority="high">
+<div id="intro">
+<h1>Soundarya GT</h1>
+<p>Software Engineer</p>
+<button id="enter"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M3 22V9a9 9 0 0 1 18 0v13M12 1v21M1 22h22M6 22V10a6 6 0 0 1 12 0v12M9 14v2m6-2v2"/></svg>Enter museum <span>→</span></button>
+</div>
+<div id="indian" role="group" aria-label="Play an instrument to open a room"></div>
+</section>
+<div id="ride" hidden>
+<canvas id="road" aria-hidden="true"></canvas>
+<div id="destination"><small>Next gallery</small><div></div></div>
+</div>
+<button id="skip" hidden>Skip journey →</button>
+<div id="doors" aria-hidden="true" hidden><div id="panels"></div><div id="sign"></div></div>
+<button id="portal" hidden><span></span></button>
+<div id="stage" hidden>
+<div id="rack" role="group" aria-label="Play an instrument to visit its exhibit"></div>
+<section id="exhibits" aria-live="polite" hidden>
+<article>
+<div class="label">Side A &nbsp; / &nbsp; About me</div>
+<h2>Soundarya GT</h2>
+<p>I’m based in Bengaluru. I build web applications and work with machine learning and AI automation.</p>
+<details><summary>Education & skills</summary>
+<p>B.E. in Information Science and Engineering, RV Institute of Technology & Management, Bengaluru (2022–2026). CGPA 8.31.</p>
+<p>Akshara PU College, Shikaripura · PUC, 2022 · 90%</p>
+<p>Java, Python, JavaScript, TypeScript, SQL, React, Node.js, Express, PostgreSQL, MongoDB, Git and AWS.</p>
+<p>Certifications in full-stack web development, cloud computing and Domino’s data analysis (2024).</p></details>
+</article>
+<article>
+<div class="label">Side A &nbsp; / &nbsp; Experience</div>
+<h2>AI Engineer Intern</h2>
+<p>LearnersByte Global InfoVision · Jan–May 2026<br>Bharat Unnati AI Fellowship</p>
+<details><summary>Internship highlights</summary><p>I built pipelines that could switch between OpenAI, Gemini and Claude, checked responses against JSON Schema and added automatic retries for webhook failures.</p><p>My n8n workflow kept customer records in sync and reduced manual data entry by 60%.</p></details>
+</article>
+<article>
+<div class="label">Side B &nbsp; / &nbsp; Project 01</div>
+<h2>Echoverse</h2>
+<p>Translate a typed sentence, a voice recording or words in a picture. Echoverse detects the language and can translate offline in the browser.</p>
+<details><summary>How it works</summary><p>I used OCR to read images and speech processing for audio. Quantized ONNX models run locally in a React and TypeScript interface styled with Tailwind CSS.</p></details>
+</article>
+<article>
+<div class="label">Side B &nbsp; / &nbsp; Project 02</div>
+<h2>Energy Optimization</h2>
+<p>IEOMS forecasts household electricity demand and suggests ways to save energy based on how a home uses power.</p>
+<details><summary>How it works</summary><p>Python loads readings into PostgreSQL and TimescaleDB. K-Means groups consumption patterns, XGBoost forecasts demand and Gemini turns the results into recommendations.</p></details>
+</article>
+<article>
+<div class="label">Side B &nbsp; / &nbsp; Project 03</div>
+<h2>Traffic Challan System</h2>
+<p>Officers can log traffic violations. Citizens can track challans and manage payments from a separate dashboard.</p>
+<details><summary>How it works</summary><p>I built role-based views with HTML, CSS and JavaScript and used Node.js with a normalized SQLite database to store the records.</p></details>
+</article>
+<article>
+<div class="label">Side B &nbsp; / &nbsp; Project 04</div>
+<h2>Email Sentiment Analyzer</h2>
+<p>A web app that classifies the sentiment of an email in under a second.</p>
+<details><summary>How it works</summary><p>The React interface communicates with a REST API built with Express and Node.js. I indexed records in MongoDB for faster lookups.</p></details>
+</article>
+<article><div class="label">Finale &nbsp; / &nbsp; Contact</div><h2>Get in touch</h2><p>Have a project or an opportunity in mind?</p><a href="mailto:soundaryagoder@gmail.com">soundaryagoder@gmail.com ↗</a></article>
+<button id="speak">▷ Read aloud</button>
+</section>
+</div>
+<div id="spots" hidden></div>
+</main>
+<footer>
+<button id="back"><span>↓</span> Scroll to explore</button>
+<div id="progress"><strong>01</strong><u></u>08</div>
+<button id="next" hidden>Next →</button>
+</footer>
+<dialog aria-labelledby="wallTitle"><button id="closeMenu" aria-label="Close menu">×</button><h2 id="wallTitle">Choose an instrument</h2><div id="switch"><button id="allRooms" aria-pressed="true">All rooms</button><button id="projects" aria-pressed="false">Projects</button></div><nav aria-label="Museum doors"></nav></dialog>
+<span id="loading" role="status">Opening the museum…</span>
+<script src="journey.js"></script>
+<script src="museum.js"></script>
+</html>
